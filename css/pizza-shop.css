@@ -1,0 +1,47 @@
+/*****************start side nav******************/
+.side-nav i{color: #B4BCCF;}
+.side-nav a{transition: all 0.1S;}
+.side-nav a:hover{
+    background-color: darkorange;
+    border-radius: 1rem;
+    padding: 0 0.5rem;
+    box-shadow: 0 0 10px darkgray;}
+.active{
+    background-color: darkorange;
+    border-radius: 1rem;
+    padding: 0 0.5rem;
+    box-shadow: 0 0 10px darkgray;}
+.active i{color: white;}
+.side-nav a:hover i{color: white;}
+.input-group input, .input-group span{background-color: #B4BCCF69;}
+.btn-div button{background-color: darkorange;}
+/**************end side nav*****************/
+.panal{
+    background-image: url(../imgs/pizza.png);
+    background-repeat: no-repeat;
+    background-position: 100% 50%;}
+/************end panal***********************/
+
+/**********start pizza with*****************/
+.pizza-with-peperona{
+    background-image: url(../imgs/peperona.png);
+    background-repeat: no-repeat;
+    background-position: 0% 100%;}
+.pizza-with-cheese{
+    background-image: url(../imgs/cheese.png);
+    background-repeat: no-repeat;
+    background-position: 0% 100%;}
+.roundedd{ border-radius: 1.2rem !important;}
+
+.add-to-cart{transform: scale(3);bottom: 15%;right: 15%}
+
+.add-to-cart a,.menu a{color: black;}
+.add-to-cart a:hover,.menu a:hover{color: darkorange;}
+/**********end pizza with*****************/
+.front{background: linear-gradient(90deg,rgba(255, 153, 33, 1) 0%, rgba(255, 203, 142, 1) 100%);}
+.back{z-index: -1;transform: rotate(-5deg);}
+@media (max-width: 992px) {
+  .panal {
+    background-position: 1500% 1500%;
+  }
+}
